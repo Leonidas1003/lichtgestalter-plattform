@@ -24,3 +24,5 @@ main, #app{color:#e7eaf0!important}th{color:#9aaac0!important}td,th{border-botto
 #app table tbody tr:hover a,#app table tbody tr:focus-within a{color:#a9c4ff!important}
 #app table tbody tr:hover .muted,#app table tbody tr:focus-within .muted{color:#b9c9dc!important}
 #app table tbody tr:hover .pill,#app table tbody tr:focus-within .pill{color:inherit}
+
+.lg-finance{min-height:0!important;height:max(240px,calc(100dvh - 165px))!important}.lg-finance iframe{display:block;min-height:0}
